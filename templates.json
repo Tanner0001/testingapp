@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "lightingPresets": [
+    "Overcast Outdoor",
+    "Direct Sun",
+    "Studio Softbox",
+    "Garage Fluorescent",
+    "Mixed"
+  ],
+  "templates": [
+    {
+      "id": "standard",
+      "version": "1",
+      "name": "Standard",
+      "description": "General 15-shot set for any asset.",
+      "colorChecker": true,
+      "shots": [
+        {
+          "id": "Front",
+          "label": "Front",
+          "overlay": "front",
+          "hint": "Square to the front, camera at mid-height.",
+          "tags": [
+            "ortho"
+          ],
+          "required": true
+        },
+        {
+          "id": "Rear",
+          "label": "Rear",
+          "overlay": "front",
+          "hint": "Square to the rear, same height and distance.",
+          "tags": [
+            "ortho"
+          ],
+          "required": true
+        },
+        {
+          "id": "Left",
+          "label": "Left Side",
+          "overlay": "side",
+          "hint": "Perpendicular to the left side, centered.",
+          "tags": [
+            "ortho"
+          ],
+          "required": true
+        },
+        {
+          "id": "Right",
+          "label": "Right Side",
+          "overlay": "side",
+          "hint": "Perpendicular to the right side, centered.",
+          "tags": [
+            "ortho"
+          ],
+          "required": true
+        },
+        {
+          "id": "FrontLeft",
+          "label": "Front-Left 3/4",
+          "overlay": "threeQuarter",
+          "hint": "45° between the two faces.",
+          "tags": [
+            "threeQuarter"
+          ],
+          "required": true
+        },
+        {
+          "id": "FrontRight",
+          "label": "Front-Right 3/4",
+          "overlay": "threeQuarter",
+          "hint": "45° between the two faces.",
+          "tags": [
+            "threeQuarter"
+          ],
+          "required": true
+        },
+        {
+          "id": "RearLeft",
+          "label": "Rear-Left 3/4",
+          "overlay": "threeQuarter",
+          "hint": "45° between the two faces.",
+          "tags": [
+            "threeQuarter"
+          ],
+          "required": true
+        },
+        {
+          "id": "RearRight",
+          "label": "Rear-Right 3/4",
+          "overlay": "threeQuarter",
+          "hint": "45° between the two faces.",
+          "tags": [
+            "threeQuarter"
+          ],
+          "required": true
+        },
+        {
+          "id": "HighFront",
+          "label": "High Front",
+          "overlay": "high",
+          "hint": "Above the top, tilt down ~30°.",
+          "tags": [
+            "elevation",
+            "high"
+          ],
+          "required": true
+        },
+        {
+          "id": "HighRear",
+          "label": "High Rear",
+          "overlay": "high",
+          "hint": "Above and behind, tilt down ~30°.",
+          "tags": [
+            "elevation",
+            "high"
+          ],
+          "required": true
+        },
+        {
+          "id": "LowFront",
+          "label": "Low Front",
+          "overlay": "low",
+          "hint": "Near ground level, tilt up ~15°.",
+          "tags": [
+            "elevation",
+            "low"
+          ],
+          "required": true
+        },
+        {
+          "id": "LowRear",
+          "label": "Low Rear",
+          "overlay": "low",
+          "hint": "Near ground level from behind, tilt up ~15°.",
+          "tags": [
+            "elevation",
+            "low"
+          ],
+          "required": true
+        },
+        {
+          "id": "DetailMaterial",
+          "label": "Detail: Material",
+          "overlay": "detail",
+          "hint": "Close-up of primary surface material.",
+          "tags": [
+            "detail",
+            "material"
+          ],
+          "required": true
+        },
+        {
+          "id": "DetailSeams",
+          "label": "Detail: Seams/Trim",
+          "overlay": "detail",
+          "hint": "Close-up of seams or trim.",
+          "tags": [
+            "detail",
+            "seam"
+          ],
+          "required": true
+        },
+        {
+          "id": "DetailBadge",
+          "label": "Detail: Badge/Assembly",
+          "overlay": "detail",
+          "hint": "Close-up of a badge or key assembly.",
+          "tags": [
+            "detail",
+            "badge"
+          ],
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "vehicle-car",
+      "version": "1",
+      "name": "Vehicle – Car",
+      "description": "Cars and light trucks: adds wheels, lights, interior and underbody.",
+      "colorChecker": true,
+      "shots": [
+        {
+          "id": "Front",
+          "label": "Front",
+          "overlay": "front",
+          "hint": "Square to the front, camera at mid-height.",
+          "tags": [
+            "ortho"
+          ],
+          "required": true
+        },
+        {
+          "id": "Rear",
+          "label": "Rear",
+          "overlay": "front",
+          "hint": "Square to the rear, same height and distance.",
+          "tags": [
+            "ortho"
+          ],
+          "required": true
+        },
+        {
+          "id": "Left",
+          "label": "Left Side",
+          "overlay": "side",
+          "hint": "Perpendicular to the left side, centered.",
+          "tags": [
+            "ortho"
+          ],
+          "required": true
+        },
+        {
+          "id": "Right",
+          "label": "Right Side",
+          "overlay": "side",
+          "hint": "Perpendicular to the right side, centered.",
+          "tags": [
+            "ortho"
+          ],
+          "required": true
+        },
+        {
+          "id": "FrontLeft",
+          "label": "Front-Left 3/4",
+          "overlay": "threeQuarter",
+          "hint": "45° between the two faces.",
+          "tags": [
+            "threeQuarter"
+          ],
+          "required": true
+        },
+        {
+          "id": "FrontRight",
+          "label": "Front-Right 3/4",
+          "overlay": "threeQuarter",
+          "hint": "45° between the two faces.",
+          "tags": [
+            "threeQuarter"
+          ],
+          "required": true
+        },
+        {
+          "id": "RearLeft",
+          "label": "Rear-Left 3/4",
+          "overlay": "threeQuarter",
+          "hint": "45° between the two faces.",
+          "tags": [
+            "threeQuarter"
+          ],
+          "required": true
+        },
+        {
+          "id": "RearRight",
+          "label": "Rear-Right 3/4",
+          "overlay": "threeQuarter",
+          "hint": "45° between the two faces.",
+          "tags": [
+            "threeQuarter"
+          ],
+          "required": true
+        },
+        {
+          "id": "HighFront",
+          "label": "High Front",
+          "overlay": "high",
+          "hint": "Above the top, tilt down ~30°.",
+          "tags": [
+            "elevation",
+            "high"
+          ],
+          "required": true
+        },
+        {
+          "id": "HighRear",
+          "label": "High Rear",
+          "overlay": "high",
+          "hint": "Above and behind, tilt down ~30°.",
+          "tags": [
+            "elevation",
+            "high"
+          ],
+          "required": true
+        },
+        {
+          "id": "LowFront",
+          "label": "Low Front",
+          "overlay": "low",
+          "hint": "Near ground level, tilt up ~15°.",
+          "tags": [
+            "elevation",
+            "low"
+          ],
+          "required": true
+        },
+        {
+          "id": "LowRear",
+          "label": "Low Rear",
+          "overlay": "low",
+          "hint": "Near ground level from behind, tilt up ~15°.",
+          "tags": [
+            "elevation",
+            "low"
+          ],
+          "required": true
+        },
+        {
+          "id": "WheelFrontLeft",
+          "label": "Wheel: Front-Left",
+          "overlay": "detail",
+          "hint": "Wheel face square-on, fill frame with tire.",
+          "tags": [
+            "detail",
+            "wheel"
+          ],
+          "required": true
+        },
+        {
+          "id": "WheelRearRight",
+          "label": "Wheel: Rear-Right",
+          "overlay": "detail",
+          "hint": "Wheel face square-on.",
+          "tags": [
+            "detail",
+            "wheel"
+          ],
+          "required": true
+        },
+        {
+          "id": "Headlight",
+          "label": "Headlight",
+          "overlay": "detail",
+          "hint": "Headlight lens at 45°.",
+          "tags": [
+            "detail",
+            "light"
+          ],
+          "required": true
+        },
+        {
+          "id": "Taillight",
+          "label": "Taillight",
+          "overlay": "detail",
+          "hint": "Taillight lens at 45°.",
+          "tags": [
+            "detail",
+            "light"
+          ],
+          "required": true
+        },
+        {
+          "id": "Badge",
+          "label": "Badges",
+          "overlay": "detail",
+          "hint": "Front and rear badges.",
+          "tags": [
+            "detail",
+            "badge"
+          ],
+          "required": true
+        },
+        {
+          "id": "Grille",
+          "label": "Grille",
+          "overlay": "detail",
+          "hint": "Grille square-on.",
+          "tags": [
+            "detail",
+            "trim"
+          ],
+          "required": true
+        },
+        {
+          "id": "Interior",
+          "label": "Interior Dash",
+          "overlay": "detail",
+          "hint": "Through the driver door, dash centered.",
+          "tags": [
+            "detail",
+            "interior"
+          ],
+          "required": false
+        },
+        {
+          "id": "Underbody",
+          "label": "Underbody",
+          "overlay": "low",
+          "hint": "Phone on the ground, pointing under the sill.",
+          "tags": [
+            "detail",
+            "underbody"
+          ],
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "prop-small",
+      "version": "1",
+      "name": "Prop – Small (turntable)",
+      "description": "Hand-sized props on a turntable, 30° steps.",
+      "colorChecker": true,
+      "shots": [
+        {
+          "id": "Turn000",
+          "label": "Turntable 0°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 0°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg0"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn030",
+          "label": "Turntable 30°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 30°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg30"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn060",
+          "label": "Turntable 60°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 60°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg60"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn090",
+          "label": "Turntable 90°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 90°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg90"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn120",
+          "label": "Turntable 120°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 120°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg120"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn150",
+          "label": "Turntable 150°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 150°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg150"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn180",
+          "label": "Turntable 180°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 180°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg180"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn210",
+          "label": "Turntable 210°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 210°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg210"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn240",
+          "label": "Turntable 240°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 240°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg240"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn270",
+          "label": "Turntable 270°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 270°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg270"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn300",
+          "label": "Turntable 300°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 300°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg300"
+          ],
+          "required": true
+        },
+        {
+          "id": "Turn330",
+          "label": "Turntable 330°",
+          "overlay": "threeQuarter",
+          "hint": "Rotate turntable to 330°, camera fixed.",
+          "tags": [
+            "turntable",
+            "deg330"
+          ],
+          "required": true
+        },
+        {
+          "id": "Top",
+          "label": "Top-down",
+          "overlay": "high",
+          "hint": "Directly above, straight down.",
+          "tags": [
+            "elevation",
+            "high"
+          ],
+          "required": true
+        },
+        {
+          "id": "Bottom",
+          "label": "Bottom",
+          "overlay": "low",
+          "hint": "Flip prop, shoot underside.",
+          "tags": [
+            "ortho",
+            "bottom"
+          ],
+          "required": true
+        },
+        {
+          "id": "DetailMaterial",
+          "label": "Detail: Material",
+          "overlay": "detail",
+          "hint": "Close-up of surface texture.",
+          "tags": [
+            "detail",
+            "material"
+          ],
+          "required": true
+        }
+      ]
+    }
+  ]
+}
